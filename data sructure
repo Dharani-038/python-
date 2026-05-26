@@ -1,0 +1,93 @@
+#tuple
+'''t=(1,2,3,4,3,5)
+print(t.count(3))
+print(t.index(1))'''
+      
+#set
+a={1,2,3,4,5,2,4,6,7}
+b={4,6,7,8,4,2}
+'''print(a.difference(b))
+print(a.difference_update(b))
+print(a.intersection(b))
+print(a.isdisjoint(b))
+print(a.issubset(b))
+print(a.issuperset(b))
+print(a.pop())
+print(a.symmetric_difference(b))
+print(a.union(b))
+a.remove(5)
+print(a)
+print(a.update(b))
+a.add(9)
+print(a)'''
+
+
+
+#dictionary
+d={1:'one',2:'two',3:'three',4:'four'}
+'''print(d)
+d.clear()
+print(d)
+print(d.get(2))
+print(d.items())
+print(d.keys())
+print(d.popitem())
+print(d.pop(2))
+d.update({4:'six'})
+print(d)'''
+
+
+a={"dharani","abi","sri"}
+b="s"
+c=dict.fromkeys(b,a)
+print(c)
+
+#data structure task
+#Create a list with 5 numbers and print it.
+'''a=[1,2,3,4,5]
+print(a)'''
+#Add a new element to a list using append().
+'''b=[1,2,3,4,5,6]
+b.append(9)
+print(b)'''
+
+#Insert an element at index 2.
+'''c=[1,2,3,4,5]
+c.insert(2,2)
+print(c)'''
+
+#Remove an element using remove().
+'''d=[1,2,3,4,5]
+d.remove(4)
+print(d)'''
+
+#move last element using pop().
+'''g=[1,2,3,4,5]
+g.pop()
+print(g)'''
+
+#Find the length of a list.
+'''a=[1,2,3,4,5,6,7,8]
+print(len(a))'''
+
+#Access first and last element.
+'''h=[1,2,3,4,5]
+first=h[0]
+last=h[-1]
+print("first element:",first)
+print("last element:",last)'''
+
+#Find maximum and minimum number.
+'''a=[1,2,3,4,5,6,7,8]
+print("MAXIMUM NUMBER",max(a))
+print("MINIMUM NUMBER",min(a))'''
+
+#Find sum of all elements.
+'''a=[1,2,3,4,5,6,7,8,9]
+print("sum of all elements:",sum(a))'''
+
+#Count how many times a number appears
+'''a=[1,2,3,4,5,2,3,2,5]
+print(a.count(2))'''
+
+      
